@@ -70,5 +70,37 @@
     "site": "AAR Fragrances",
     "url": "https://www.aarfragrances.com/product/rasasi-hawas-eclat-for-her",
     "parser": "aarfragrances"
+  },
+  {
+    "id": "afnan-rare-reef-pn",
+    "brand": "Afnan",
+    "name": "Rare Reef Extrait De Parfum 100ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/afnan-rare-reef-extrait-de-parfum-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-rare-reef-fc",
+    "brand": "Afnan",
+    "name": "Rare Reef Extrait De Parfum 100ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/afnan-rare-reef-extrait-de-parfum-for-unisex",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-rare-reef-aar",
+    "brand": "Afnan",
+    "name": "Rare Reef Extrait De Parfum 100ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/afnan-rare-reef",
+    "parser": "aarfragrances"
+  },
+  {
+    "id": "rayhaan-pacific-aura-pn",
+    "brand": "Rayhaan",
+    "name": "Pacific Aura EDP 100ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/rayhaan-pacific-aura-eau-de-parfum-for-men",
+    "parser": "shopify"
   }
 ]
