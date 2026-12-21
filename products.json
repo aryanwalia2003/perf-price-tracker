@@ -1,0 +1,42 @@
+[
+  {
+    "id": "armaf-cdn-intense-pn",
+    "brand": "Armaf",
+    "name": "Club De Nuit Intense Man EDT 105ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/club-de-nuit-intense-man-eau-de-toilette",
+    "parser": "shopify"
+  },
+  {
+    "id": "lattafa-khamrah-pn",
+    "brand": "Lattafa",
+    "name": "Khamrah EDP 100ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/lattafa-khamrah-eau-de-parfum",
+    "parser": "shopify"
+  },
+  {
+    "id": "lattafa-khamrah-fc",
+    "brand": "Lattafa",
+    "name": "Khamrah EDP 100ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/lattafa-khamrah-eau-de-perfum-100ml",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-stardust-aar",
+    "brand": "Afnan",
+    "name": "Stardust Extrait De Parfum 100ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/afnan-stardust",
+    "parser": "aarfragrances"
+  },
+  {
+    "id": "rasasi-hawas-blanche-aar",
+    "brand": "Rasasi",
+    "name": "Hawas Blanche EDP 100ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/rasasi-hawas-blanche",
+    "parser": "aarfragrances"
+  }
+]
