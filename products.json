@@ -38,5 +38,37 @@
     "site": "AAR Fragrances",
     "url": "https://www.aarfragrances.com/product/rasasi-hawas-blanche",
     "parser": "aarfragrances"
+  },
+  {
+    "id": "armaf-tres-nuit-pn",
+    "brand": "Armaf",
+    "name": "Tres Nuit Pour Homme EDT",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/armaf-tres-nuit-pour-homme",
+    "parser": "shopify"
+  },
+  {
+    "id": "armaf-cdn-intense-150-fc",
+    "brand": "Armaf",
+    "name": "Club De Nuit Intense Man EDP 150ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/armaf-club-de-nuit-intense-man-eau-de-parfum-150ml",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-9pm-night-out-aar",
+    "brand": "Afnan",
+    "name": "9 PM Night Out EDP 100ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/afnan-9-pm-night-out",
+    "parser": "aarfragrances"
+  },
+  {
+    "id": "rasasi-hawas-eclat-her-aar",
+    "brand": "Rasasi",
+    "name": "Hawas Eclat For Her EDP 100ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/rasasi-hawas-eclat-for-her",
+    "parser": "aarfragrances"
   }
 ]
