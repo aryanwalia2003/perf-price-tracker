@@ -166,5 +166,29 @@
     "site": "Perfume Network India",
     "url": "https://www.perfumenetwork.in/products/lattafa-eclaire-eau-de-parfum-for-unisex",
     "parser": "shopify"
+  },
+  {
+    "id": "arabiyat-marwa-pn",
+    "brand": "Arabiyat Prestige",
+    "name": "Marwa EDP 100ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/arabiyat-prestige-marwa-eau-de-parfum-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "arabiyat-marwa-fc",
+    "brand": "Arabiyat Prestige",
+    "name": "Marwa EDP 100ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/arabiyat-marwa-eau-de-parfum-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "arabiyat-marwa-aar",
+    "brand": "Arabiyat Prestige",
+    "name": "Marwa EDP 100ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/arabiyat-prestige-marwa",
+    "parser": "aarfragrances"
   }
 ]
