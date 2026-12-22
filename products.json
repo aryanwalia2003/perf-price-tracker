@@ -102,5 +102,45 @@
     "site": "Perfume Network India",
     "url": "https://www.perfumenetwork.in/products/rayhaan-pacific-aura-eau-de-parfum-for-men",
     "parser": "shopify"
+  },
+  {
+    "id": "rasasi-shuhrah-men-aar",
+    "brand": "Rasasi",
+    "name": "Shuhrah Pour Homme EDP 90ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/rasasi-shuhrah-for-men",
+    "parser": "aarfragrances"
+  },
+  {
+    "id": "afnan-turathi-electric-aar",
+    "brand": "Afnan",
+    "name": "Turathi Electric EDP 90ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/afnan-turathi-electric",
+    "parser": "aarfragrances"
+  },
+  {
+    "id": "afnan-turathi-blue-aar",
+    "brand": "Afnan",
+    "name": "Turathi Blue EDP 90ml",
+    "site": "AAR Fragrances",
+    "url": "https://www.aarfragrances.com/product/afnan-turathi-blue",
+    "parser": "aarfragrances"
+  },
+  {
+    "id": "lattafa-yara-pn",
+    "brand": "Lattafa",
+    "name": "Yara EDP For Women",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/lattafa-yara-eau-de-parfum-for-women",
+    "parser": "shopify"
+  },
+  {
+    "id": "lattafa-yara-fc",
+    "brand": "Lattafa",
+    "name": "Yara EDP For Women",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/lattafa-yara-eau-de-parfum-for-women",
+    "parser": "shopify"
   }
 ]
