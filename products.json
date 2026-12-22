@@ -305,5 +305,21 @@
     "url": "https://scentira.in/products/swiss-arabian-shumoukh-al-ghutra-eau-de-parfum",
     "parser": "shopify",
     "variant_hint": "100"
+  },
+  {
+    "id": "lalique-encre-noire-pn",
+    "brand": "Lalique",
+    "name": "Encre Noire EDT 100ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/lalique-encre-noire",
+    "parser": "shopify"
+  },
+  {
+    "id": "lalique-encre-noire-fc",
+    "brand": "Lalique",
+    "name": "Encre Noire EDT 100ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/lalique-encre-noir-edt-for-men-100ml",
+    "parser": "shopify"
   }
 ]
