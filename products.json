@@ -262,5 +262,21 @@
     "site": "FridayCharm",
     "url": "https://www.fridaycharm.com/products/ahmed-al-maghribi-kaaf-eau-de-parfum-for-unisex",
     "parser": "shopify"
+  },
+  {
+    "id": "belvish-rasasi-hawas-sapphire",
+    "brand": "Rasasi",
+    "name": "Hawas Sapphire EDP 100ml",
+    "site": "Belvish",
+    "url": "https://belvish.com/products/rasasi-hawas-sapphire-edp-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "belvish-lattafa-opulent-musk",
+    "brand": "Lattafa",
+    "name": "Opulent Musk EDP 100ml (Unisex)",
+    "site": "Belvish",
+    "url": "https://belvish.com/products/lattafa-opulent-musk-edp-unisex",
+    "parser": "shopify"
   }
 ]
