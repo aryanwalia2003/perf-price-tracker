@@ -190,5 +190,77 @@
     "site": "AAR Fragrances",
     "url": "https://www.aarfragrances.com/product/arabiyat-prestige-marwa",
     "parser": "aarfragrances"
+  },
+  {
+    "id": "rasasi-fattan-homme-pn",
+    "brand": "Rasasi",
+    "name": "Fattan Pour Homme EDP 50ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/fattan-pour-homme",
+    "parser": "shopify"
+  },
+  {
+    "id": "rasasi-fattan-homme-fc",
+    "brand": "Rasasi",
+    "name": "Fattan Pour Homme EDP 50ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/rasasi-fattan-pour-homme-for-men-perfume-50ml",
+    "parser": "shopify"
+  },
+  {
+    "id": "french-avenue-liquid-brun-pn",
+    "brand": "French Avenue",
+    "name": "Liquid Brun EDP 100ml (Unisex)",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/french-avenue-liquid-brun-eau-de-parfum-for-unisex",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-supremacy-collectors-pn",
+    "brand": "Afnan",
+    "name": "Supremacy Collector's Edition EDP",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/afnan-supremacy-collectors-edition-eau-de-parfum-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-supremacy-collectors-fc",
+    "brand": "Afnan",
+    "name": "Supremacy Collector's Edition EDP",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/afnan-supremacy-collectors-edition-eau-de-parfum-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-supremacy-noi-150-pn",
+    "brand": "Afnan",
+    "name": "Supremacy Not Only Intense Extrait 150ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/afnan-supremacy-not-only-intense",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-supremacy-noi-100-fc",
+    "brand": "Afnan",
+    "name": "Supremacy Not Only Intense EDP 100ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/afnan-supremacy-not-only-intense-edp-100ml",
+    "parser": "shopify"
+  },
+  {
+    "id": "ahmed-al-maghribi-kaaf-extrait-pn",
+    "brand": "Ahmed Al Maghribi",
+    "name": "Kaaf Extrait De Parfum",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/ahmed-al-maghribi-kaaf",
+    "parser": "shopify"
+  },
+  {
+    "id": "ahmed-al-maghribi-kaaf-edp-fc",
+    "brand": "Ahmed Al Maghribi",
+    "name": "Kaaf EDP 100ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/ahmed-al-maghribi-kaaf-eau-de-parfum-for-unisex",
+    "parser": "shopify"
   }
 ]
