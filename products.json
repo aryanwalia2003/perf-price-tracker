@@ -142,5 +142,29 @@
     "site": "FridayCharm",
     "url": "https://www.fridaycharm.com/products/lattafa-yara-eau-de-parfum-for-women",
     "parser": "shopify"
+  },
+  {
+    "id": "lattafa-asad-bourbon-pn",
+    "brand": "Lattafa",
+    "name": "Asad Bourbon EDP 100ml",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/lattafa-asad-bourbon-eau-de-parfum-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "lattafa-asad-bourbon-fc",
+    "brand": "Lattafa",
+    "name": "Asad Bourbon EDP 100ml",
+    "site": "FridayCharm",
+    "url": "https://www.fridaycharm.com/products/lattafa-asad-bourbon-eau-de-parfum-for-men-new-release-2025",
+    "parser": "shopify"
+  },
+  {
+    "id": "lattafa-eclaire-pn",
+    "brand": "Lattafa",
+    "name": "Eclaire EDP 100ml (Unisex)",
+    "site": "Perfume Network India",
+    "url": "https://www.perfumenetwork.in/products/lattafa-eclaire-eau-de-parfum-for-unisex",
+    "parser": "shopify"
   }
 ]
