@@ -278,5 +278,32 @@
     "site": "Belvish",
     "url": "https://belvish.com/products/lattafa-opulent-musk-edp-unisex",
     "parser": "shopify"
+  },
+  {
+    "id": "scentira-lattafa-khamrah",
+    "brand": "Lattafa",
+    "name": "Khamrah EDP 100ml",
+    "site": "Scentira",
+    "url": "https://scentira.in/products/lattafa-khamrah-eau-de-parfum",
+    "parser": "shopify",
+    "variant_hint": "100"
+  },
+  {
+    "id": "scentira-lattafa-velvet-oud",
+    "brand": "Lattafa",
+    "name": "Velvet Oud EDP 100ml",
+    "site": "Scentira",
+    "url": "https://scentira.in/products/lattafa-velvet-oud-eau-de-parfum",
+    "parser": "shopify",
+    "variant_hint": "100"
+  },
+  {
+    "id": "scentira-swiss-arabian-shumoukh",
+    "brand": "Swiss Arabian",
+    "name": "Shumoukh Al Ghutra EDP 100ml",
+    "site": "Scentira",
+    "url": "https://scentira.in/products/swiss-arabian-shumoukh-al-ghutra-eau-de-parfum",
+    "parser": "shopify",
+    "variant_hint": "100"
   }
 ]

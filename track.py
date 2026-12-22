@@ -26,10 +26,18 @@ def fetch(url):
         return r.read().decode("utf-8", "replace")
 
 
-def parse_shopify(url):
+def parse_shopify(url, variant_hint=None):
     try:
         data = json.loads(fetch(url.rstrip("/") + ".json"))
         variants = data["product"]["variants"]
+        # some stores (e.g. decant sellers) list several sizes as variants on one
+        # product page; without a hint, min(price) would silently grab the
+        # cheapest decant instead of the full bottle.
+        if variant_hint:
+            matched = [v for v in variants if variant_hint.lower() in (v.get("title") or "").lower()]
+            if not matched:
+                raise RuntimeError(f"no variant matching {variant_hint!r}")
+            variants = matched
         prices = [float(v["price"]) for v in variants]
         compares = [float(v["compare_at_price"]) for v in variants if v.get("compare_at_price")]
         return min(prices), (max(compares) if compares else None)
@@ -49,7 +57,7 @@ def parse_shopify(url):
     raise RuntimeError("could not parse shopify price")
 
 
-def parse_aarfragrances(url):
+def parse_aarfragrances(url, variant_hint=None):
     html = fetch(url)
     m = re.search(r'text-primary">\s*\u20b9([\d,]+\.\d{2})', html)
     if not m:
@@ -84,7 +92,7 @@ def main():
     for p in PRODUCTS:
         label = f"{p['brand']} {p['name']} @ {p['site']}"
         try:
-            price, mrp = PARSERS[p["parser"]](p["url"])
+            price, mrp = PARSERS[p["parser"]](p["url"], p.get("variant_hint"))
         except Exception as e:
             print(f"[skip] {label}: {e}")
             continue
