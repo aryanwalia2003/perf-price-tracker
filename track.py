@@ -88,6 +88,7 @@ def main():
     first_run = not history
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
     changed = False
+    best = {}  # (brand, name) -> (price, site), cheapest source seen this run
 
     for p in PRODUCTS:
         label = f"{p['brand']} {p['name']} @ {p['site']}"
@@ -96,6 +97,10 @@ def main():
         except Exception as e:
             print(f"[skip] {label}: {e}")
             continue
+
+        key = (p["brand"], p["name"])
+        if key not in best or price < best[key][0]:
+            best[key] = (price, p["site"])
 
         prior = history.get(p["id"], [])
         prior_min = min((e["price"] for e in prior), default=None)
@@ -121,6 +126,13 @@ def main():
 
     if first_run and changed:
         notify("Perfume tracker is live", "Baseline prices recorded for all products.", "https://ntfy.sh/" + NTFY_TOPIC)
+
+    if best:
+        lines = [
+            f"{brand} {name}: \u20b9{price:,.0f} @ {site}"
+            for (brand, name), (price, site) in sorted(best.items())
+        ]
+        notify(f"Best prices ({len(lines)} perfumes)", "\n".join(lines), "https://ntfy.sh/" + NTFY_TOPIC)
 
 
 if __name__ == "__main__":
