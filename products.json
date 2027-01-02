@@ -329,5 +329,133 @@
     "site": "FridayCharm",
     "url": "https://www.fridaycharm.com/products/lalique-encre-noir-edt-for-men-100ml",
     "parser": "shopify"
+  },
+  {
+    "id": "afnan-9pm-night-out-official",
+    "brand": "Afnan",
+    "name": "9 PM Night Out EDP 100ml",
+    "site": "Afnan Official (india.afnan.com)",
+    "url": "https://india.afnan.com/products/9pm-night-out",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-rare-reef-official",
+    "brand": "Afnan",
+    "name": "Rare Reef Extrait De Parfum 100ml",
+    "site": "Afnan Official (india.afnan.com)",
+    "url": "https://india.afnan.com/products/rare-reef",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-supremacy-collectors-official",
+    "brand": "Afnan",
+    "name": "Supremacy Collector's Edition EDP",
+    "site": "Afnan Official (india.afnan.com)",
+    "url": "https://india.afnan.com/products/supremacy-collectors-edition",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-supremacy-noi-official",
+    "brand": "Afnan",
+    "name": "Supremacy Not Only Intense EDP 100ml",
+    "site": "Afnan Official (india.afnan.com)",
+    "url": "https://india.afnan.com/products/supremacy-not-only-intense",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-turathi-blue-official",
+    "brand": "Afnan",
+    "name": "Turathi Blue EDP 90ml",
+    "site": "Afnan Official (india.afnan.com)",
+    "url": "https://india.afnan.com/products/turathi-blue-homme",
+    "parser": "shopify"
+  },
+  {
+    "id": "afnan-turathi-electric-official",
+    "brand": "Afnan",
+    "name": "Turathi Electric EDP 90ml",
+    "site": "Afnan Official (india.afnan.com)",
+    "url": "https://india.afnan.com/products/turathi-electric",
+    "parser": "shopify"
+  },
+  {
+    "id": "lattafa-asad-bourbon-official",
+    "brand": "Lattafa",
+    "name": "Asad Bourbon EDP 100ml",
+    "site": "Lattafa Official (lattafaindia.com)",
+    "url": "https://www.lattafaindia.com/products/asad-bourbon",
+    "parser": "shopify"
+  },
+  {
+    "id": "lattafa-khamrah-official",
+    "brand": "Lattafa",
+    "name": "Khamrah EDP 100ml",
+    "site": "Lattafa Official (lattafaindia.com)",
+    "url": "https://www.lattafaindia.com/products/khamrah",
+    "parser": "shopify"
+  },
+  {
+    "id": "broadway-afnan-turathi-blue",
+    "brand": "Afnan",
+    "name": "Turathi Blue EDP 90ml",
+    "site": "Broadway Live",
+    "url": "https://shop.broadwaylive.in/products/afnan-turathi-blue-eau-de-parfum-90-ml-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "broadway-afnan-turathi-electric",
+    "brand": "Afnan",
+    "name": "Turathi Electric EDP 90ml",
+    "site": "Broadway Live",
+    "url": "https://shop.broadwaylive.in/products/afnan-turathi-electric-eau-de-parfum-90-ml-for-men-women",
+    "parser": "shopify"
+  },
+  {
+    "id": "broadway-lattafa-khamrah",
+    "brand": "Lattafa",
+    "name": "Khamrah EDP 100ml",
+    "site": "Broadway Live",
+    "url": "https://shop.broadwaylive.in/products/lattafa-khamrah-eau-de-parfum-100-ml-for-men-women",
+    "parser": "shopify"
+  },
+  {
+    "id": "broadway-lattafa-yara",
+    "brand": "Lattafa",
+    "name": "Yara EDP For Women",
+    "site": "Broadway Live",
+    "url": "https://shop.broadwaylive.in/products/lattafa-yara-eau-de-parfum-100-ml-for-women",
+    "parser": "shopify"
+  },
+  {
+    "id": "broadway-ahmed-al-maghribi-kaaf",
+    "brand": "Ahmed Al Maghribi",
+    "name": "Kaaf EDP 100ml",
+    "site": "Broadway Live",
+    "url": "https://shop.broadwaylive.in/products/ahmed-al-maghribi-kaaf-eau-de-parfum-100-ml-for-men-women",
+    "parser": "shopify"
+  },
+  {
+    "id": "perfumepalace-rayhaan-pacific-aura",
+    "brand": "Rayhaan",
+    "name": "Pacific Aura EDP 100ml",
+    "site": "Perfume Palace",
+    "url": "https://perfumepalace.in/products/rayhaan-pacific-aura-eau-de-parfum-100ml-for-men",
+    "parser": "shopify"
+  },
+  {
+    "id": "perfumepalace-arabiyat-marwa",
+    "brand": "Arabiyat Prestige",
+    "name": "Marwa EDP 100ml",
+    "site": "Perfume Palace",
+    "url": "https://perfumepalace.in/products/arabiyat-prestige-marwa-eau-de-parfum-100ml-for-man",
+    "parser": "shopify"
+  },
+  {
+    "id": "perfumepalace-french-avenue-liquid-brun",
+    "brand": "French Avenue",
+    "name": "Liquid Brun EDP 100ml (Unisex)",
+    "site": "Perfume Palace",
+    "url": "https://perfumepalace.in/products/fragrance-world-french-avenue-liquid-brun-eau-de-parfum-100ml-for-men",
+    "parser": "shopify"
   }
 ]
